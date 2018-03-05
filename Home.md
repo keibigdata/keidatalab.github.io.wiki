@@ -47,3 +47,49 @@ build-essential 패키지는 수동설치로 지정합니다.
 Use 'sudo apt autoremove' to remove them.
 0개 업그레이드, 0개 새로 설치, 0개 제거 및 121개 업그레이드 안 함.
 ~~~
+~~~
+You@DataLX01:~$ sudo apt-get install ruby`ruby -e 'puts RUBY_VERSION[/\d+\.\d+/]'`-dev
+패키지 목록을 읽는 중입니다... 완료
+의존성 트리를 만드는 중입니다       
+상태 정보를 읽는 중입니다... 완료
+다음 패키지가 자동으로 설치되었지만 더 이상 필요하지 않습니다:
+  bridge-utils containerd linux-headers-4.4.0-101
+  linux-headers-4.4.0-101-generic linux-headers-4.4.0-103
+  linux-headers-4.4.0-103-generic linux-headers-4.4.0-104
+  linux-headers-4.4.0-104-generic linux-image-4.4.0-101-generic
+  linux-image-4.4.0-103-generic linux-image-4.4.0-104-generic
+  linux-image-extra-4.4.0-101-generic linux-image-extra-4.4.0-103-generic
+  linux-image-extra-4.4.0-104-generic linux-signed-image-4.4.0-101-generic
+  linux-signed-image-4.4.0-103-generic linux-signed-image-4.4.0-104-generic
+  linux-signed-image-4.4.0-109-generic runc ubuntu-fan
+Use 'sudo apt autoremove' to remove them.
+The following additional packages will be installed:
+  libgmp-dev libgmpxx4ldbl
+제안하는 패키지:
+  gmp-doc libgmp10-doc libmpfr-dev
+다음 새 패키지를 설치할 것입니다:
+  libgmp-dev libgmpxx4ldbl ruby2.3-dev
+0개 업그레이드, 3개 새로 설치, 0개 제거 및 121개 업그레이드 안 함.
+1,356 k바이트 아카이브를 받아야 합니다.
+이 작업 후 6,493 k바이트의 디스크 공간을 더 사용하게 됩니다.
+계속 하시겠습니까? [Y/n] Y
+받기:1 http://kr.archive.ubuntu.com/ubuntu xenial/main amd64 libgmpxx4ldbl amd64 2:6.1.0+dfsg-2 [8,948 B]
+받기:2 http://kr.archive.ubuntu.com/ubuntu xenial/main amd64 libgmp-dev amd64 2:6.1.0+dfsg-2 [314 kB]
+받기:3 http://kr.archive.ubuntu.com/ubuntu xenial-updates/main amd64 ruby2.3-dev amd64 2.3.1-2~16.04.6 [1,033 kB]
+내려받기 1,356 k바이트, 소요시간 2초 (567 k바이트/초)
+Selecting previously unselected package libgmpxx4ldbl:amd64.
+(데이터베이스 읽는중 ...현재 401962개의 파일과 디렉터리가 설치되어 있습니다.)
+Preparing to unpack .../libgmpxx4ldbl_2%3a6.1.0+dfsg-2_amd64.deb ...
+Unpacking libgmpxx4ldbl:amd64 (2:6.1.0+dfsg-2) ...
+Selecting previously unselected package libgmp-dev:amd64.
+Preparing to unpack .../libgmp-dev_2%3a6.1.0+dfsg-2_amd64.deb ...
+Unpacking libgmp-dev:amd64 (2:6.1.0+dfsg-2) ...
+Selecting previously unselected package ruby2.3-dev:amd64.
+Preparing to unpack .../ruby2.3-dev_2.3.1-2~16.04.6_amd64.deb ...
+Unpacking ruby2.3-dev:amd64 (2.3.1-2~16.04.6) ...
+Processing triggers for libc-bin (2.23-0ubuntu10) ...
+libgmpxx4ldbl:amd64 (2:6.1.0+dfsg-2) 설정하는 중입니다 ...
+libgmp-dev:amd64 (2:6.1.0+dfsg-2) 설정하는 중입니다 ...
+ruby2.3-dev:amd64 (2.3.1-2~16.04.6) 설정하는 중입니다 ...
+Processing triggers for libc-bin (2.23-0ubuntu10) .
+~~~
