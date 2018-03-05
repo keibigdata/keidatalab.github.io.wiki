@@ -47,6 +47,7 @@ build-essential 패키지는 수동설치로 지정합니다.
 Use 'sudo apt autoremove' to remove them.
 0개 업그레이드, 0개 새로 설치, 0개 제거 및 121개 업그레이드 안 함.
 ~~~
+https://stackoverflow.com/questions/20559255/error-while-installing-json-gem-mkmf-rb-cant-find-header-files-for-ruby
 ~~~
 You@DataLX01:~$ sudo apt-get install ruby`ruby -e 'puts RUBY_VERSION[/\d+\.\d+/]'`-dev
 패키지 목록을 읽는 중입니다... 완료
