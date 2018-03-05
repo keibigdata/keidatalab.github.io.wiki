@@ -93,3 +93,99 @@ libgmp-dev:amd64 (2:6.1.0+dfsg-2) 설정하는 중입니다 ...
 ruby2.3-dev:amd64 (2.3.1-2~16.04.6) 설정하는 중입니다 ...
 Processing triggers for libc-bin (2.23-0ubuntu10) .
 ~~~
+
+~~~
+You@DataLX01:~$ sudo gem install jekyll
+Building native extensions.  This could take a while...
+Successfully installed http_parser.rb-0.6.0
+Fetching: eventmachine-1.2.5.gem (100%)
+Building native extensions.  This could take a while...
+Successfully installed eventmachine-1.2.5
+Fetching: em-websocket-0.5.1.gem (100%)
+Successfully installed em-websocket-0.5.1
+Fetching: concurrent-ruby-1.0.5.gem (100%)
+Successfully installed concurrent-ruby-1.0.5
+Fetching: i18n-0.9.5.gem (100%)
+Successfully installed i18n-0.9.5
+Fetching: rb-fsevent-0.10.3.gem (100%)
+Successfully installed rb-fsevent-0.10.3
+Fetching: ffi-1.9.23.gem (100%)
+Building native extensions.  This could take a while...
+Successfully installed ffi-1.9.23
+Fetching: rb-inotify-0.9.10.gem (100%)
+Successfully installed rb-inotify-0.9.10
+Fetching: sass-listen-4.0.0.gem (100%)
+Successfully installed sass-listen-4.0.0
+Fetching: sass-3.5.5.gem (100%)
+Successfully installed sass-3.5.5
+Fetching: jekyll-sass-converter-1.5.2.gem (100%)
+Successfully installed jekyll-sass-converter-1.5.2
+Fetching: ruby_dep-1.5.0.gem (100%)
+Successfully installed ruby_dep-1.5.0
+Fetching: listen-3.1.5.gem (100%)
+Successfully installed listen-3.1.5
+Fetching: jekyll-watch-2.0.0.gem (100%)
+Successfully installed jekyll-watch-2.0.0
+Fetching: kramdown-1.16.2.gem (100%)
+Successfully installed kramdown-1.16.2
+Fetching: liquid-4.0.0.gem (100%)
+Successfully installed liquid-4.0.0
+Fetching: mercenary-0.3.6.gem (100%)
+Successfully installed mercenary-0.3.6
+Fetching: forwardable-extended-2.6.0.gem (100%)
+Successfully installed forwardable-extended-2.6.0
+Fetching: pathutil-0.16.1.gem (100%)
+Successfully installed pathutil-0.16.1
+Fetching: rouge-3.1.1.gem (100%)
+Successfully installed rouge-3.1.1
+Fetching: safe_yaml-1.0.4.gem (100%)
+Successfully installed safe_yaml-1.0.4
+Fetching: jekyll-3.7.3.gem (100%)
+Successfully installed jekyll-3.7.3
+Parsing documentation for http_parser.rb-0.6.0
+Installing ri documentation for http_parser.rb-0.6.0
+Parsing documentation for eventmachine-1.2.5
+Installing ri documentation for eventmachine-1.2.5
+Parsing documentation for em-websocket-0.5.1
+Installing ri documentation for em-websocket-0.5.1
+Parsing documentation for concurrent-ruby-1.0.5
+Installing ri documentation for concurrent-ruby-1.0.5
+Parsing documentation for i18n-0.9.5
+Installing ri documentation for i18n-0.9.5
+Parsing documentation for rb-fsevent-0.10.3
+Installing ri documentation for rb-fsevent-0.10.3
+Parsing documentation for ffi-1.9.23
+Installing ri documentation for ffi-1.9.23
+Parsing documentation for rb-inotify-0.9.10
+Installing ri documentation for rb-inotify-0.9.10
+Parsing documentation for sass-listen-4.0.0
+Installing ri documentation for sass-listen-4.0.0
+Parsing documentation for sass-3.5.5
+Installing ri documentation for sass-3.5.5
+Parsing documentation for jekyll-sass-converter-1.5.2
+Installing ri documentation for jekyll-sass-converter-1.5.2
+Parsing documentation for ruby_dep-1.5.0
+Installing ri documentation for ruby_dep-1.5.0
+Parsing documentation for listen-3.1.5
+Installing ri documentation for listen-3.1.5
+Parsing documentation for jekyll-watch-2.0.0
+Installing ri documentation for jekyll-watch-2.0.0
+Parsing documentation for kramdown-1.16.2
+Installing ri documentation for kramdown-1.16.2
+Parsing documentation for liquid-4.0.0
+Installing ri documentation for liquid-4.0.0
+Parsing documentation for mercenary-0.3.6
+Installing ri documentation for mercenary-0.3.6
+Parsing documentation for forwardable-extended-2.6.0
+Installing ri documentation for forwardable-extended-2.6.0
+Parsing documentation for pathutil-0.16.1
+Installing ri documentation for pathutil-0.16.1
+Parsing documentation for rouge-3.1.1
+Installing ri documentation for rouge-3.1.1
+Parsing documentation for safe_yaml-1.0.4
+Installing ri documentation for safe_yaml-1.0.4
+Parsing documentation for jekyll-3.7.3
+Installing ri documentation for jekyll-3.7.3
+Done installing documentation for http_parser.rb, eventmachine, em-websocket, concurrent-ruby, i18n, rb-fsevent, ffi, rb-inotify, sass-listen, sass, jekyll-sass-converter, ruby_dep, listen, jekyll-watch, kramdown, liquid, mercenary, forwardable-extended, pathutil, rouge, safe_yaml, jekyll after 31 seconds
+22 gems installed
+~~~
